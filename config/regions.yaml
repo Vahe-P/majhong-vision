@@ -1,0 +1,129 @@
+# 麻将游戏屏幕区域配置
+
+screen:
+  width: 1440
+  height: 648
+  orig_width: 2400
+  orig_height: 1080
+
+# 置信度阈值
+confidence:
+  min_threshold: 0.6      # 全局最低置信度
+  high_threshold: 0.8     # 高置信度
+
+# 区域定义
+regions:
+  # 手牌区域 - 屏幕底部
+  hand:
+    x_min: 0
+    x_max: 1450
+    y_min: 450
+    y_max: 648
+    description: "当前玩家的手牌区域"
+  
+  # 自己的明牌区域
+  meld:
+    x_min: 0
+    x_max: 1440
+    y_min: 525
+    y_max: 625
+    description: "当前玩家的明牌区域"
+  
+  # 杠牌临时区域
+  meld_tmp:
+    x_min: 0
+    x_max: 1440
+    y_min: 500
+    y_max: 605
+    description: "杠牌临时检测区域"
+  
+  # 自己的牌河
+  discard_self:
+    x_min: 500
+    x_max: 950
+    y_min: 380
+    y_max: 508
+    min_threshold: 0.5
+    description: "当前玩家的弃牌区域"
+  
+  # 左家牌河
+  discard_left:
+    x_min: 140
+    x_max: 320
+    y_min: 110
+    y_max: 475
+    min_confidence: 0.5
+    description: "左家玩家的弃牌区域"
+  
+  # 左家明牌区域
+  meld_left:
+    x_min: 95
+    x_max: 160
+    y_min: 110
+    y_max: 500
+    description: "左家的明牌区域"
+  
+  # 右家牌河
+  discard_right:
+    x_min: 1120
+    x_max: 1290
+    y_min: 110
+    y_max: 475
+    min_confidence: 0.5
+    description: "右家玩家的弃牌区域"
+  
+  # 右家明牌区域
+  meld_right:
+    x_min: 1280
+    x_max: 1340
+    y_min: 50
+    y_max: 480
+    description: "右家的明牌区域"
+  
+  # 财神标识区域 - 左上角
+  godtile:
+    x_min: 0
+    x_max: 80
+    y_min: 0
+    y_max: 80
+    description: "财神牌标识区域"
+  
+  # 中央区域
+  center:
+    x_min: 450
+    x_max: 989
+    y_min: 200
+    y_max: 420
+    min_confidence: 0.7
+    description: "中央区域，显示刚打出的牌"
+  
+  # 下一张牌区域
+  next_self:
+    x_min: 685
+    x_max: 755
+    y_min: 420
+    y_max: 510
+    min_confidence: 0.6
+    description: "自己的下一张牌区域"
+  
+  next_right:
+    x_min: 895
+    x_max: 980
+    y_min: 255
+    y_max: 400
+    min_confidence: 0.6
+    description: "右家的下一张牌区域"
+  
+  next_left:
+    x_min: 465
+    x_max: 550
+    y_min: 255
+    y_max: 400
+    min_confidence: 0.6
+    description: "左家的下一张牌区域"
+
+# 玩家位置映射
+players:
+  player_0: "self"    # 自己
+  player_1: "right"   # 右家
+  player_2: "left"    # 左家

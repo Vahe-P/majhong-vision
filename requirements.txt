@@ -1,0 +1,29 @@
+# ===== Core Framework =====
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# ===== Machine Learning =====
+torch>=2.0.0
+ultralytics>=8.0.0
+numpy>=1.24.0
+
+# ===== Computer Vision =====
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# ===== HTTP & Networking =====
+httpx>=0.25.0
+
+# ===== Template Rendering =====
+jinja2>=3.1.0
+
+# ===== Voice Synthesis =====
+pyttsx3>=2.90
+
+# ===== Configuration =====
+PyYAML>=6.0
+
+# ===== Utilities (for live screen capture mode) =====
+# pygetwindow>=0.0.9   # Windows only — install manually if using scrcpy mode
+# pyobjc-framework-Quartz  # macOS only — install manually if using scrcpy mode

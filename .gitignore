@@ -1,0 +1,93 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ===== Virtual Environments =====
+venv/
+env/
+ENV/
+.venv/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== Environment & Secrets =====
+.env
+.env.local
+.env.production
+
+# ===== Model Weights (large files) =====
+*.pt
+*.pth
+*.onnx
+*.bin
+!mh_service3/mh_service/output/*/checkpoints/*.pt
+
+# ===== Video & Media Files =====
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# ===== Output & Temp =====
+out/
+output/
+logs/
+tts_output/
+tts_audio/
+uploads/
+*.tmp
+*.temp.*
+
+# ===== Data Files =====
+*.jsonl
+all_results.json
+test1.json
+new.json
+old.json
+chaipai2.json
+verification_result.txt
+
+# ===== Byte-compiled =====
+*.pyc
+*.pyo
+
+# ===== Testing & Coverage =====
+.pytest_cache/
+htmlcov/
+.coverage
+.tox/
+.nox/
+
+# ===== Package Managers =====
+node_modules/
+package-lock.json
+
+# ===== macOS =====
+__MACOSX/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
